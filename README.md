@@ -2,12 +2,7 @@
 
 <img src="assets/banner.jpg" alt="QueueMic — Sing Together. In Perfect Sync." width="100%" />
 
-<br />
-<br />
-
-<img src="assets/icon.png" alt="QueueMic App Icon" width="88" />
-
-# QueueMic
+# Queue Mic
 
 **Offline-first collaborative karaoke for Android — sing together in perfect sync over local Wi-Fi or mobile hotspot, no internet required after setup.**
 
